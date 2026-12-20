@@ -1,0 +1,21 @@
+{
+  "author": "writer",
+  "reviewer": "auditor",
+  "draft_sha256": "5a40640a2e8d3373289aff778094f4564b5affbaf40124ff142f6e13fb251afd",
+  "evidence_sha256": "a683fe3358d4649ec66862a6781928b8cdc39b5e33228a721015871f8ceff850",
+  "claims": [
+    {
+      "text": "The example run rejected three rows.",
+      "source": "log",
+      "label": "OBSERVED",
+      "decision": "reviewed"
+    },
+    {
+      "text": "A clearer template might reduce rejected rows.",
+      "source": "log",
+      "label": "INFERRED",
+      "risk": "No comparison run has been made.",
+      "decision": "reviewed"
+    }
+  ]
+}
